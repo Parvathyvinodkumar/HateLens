@@ -1,0 +1,21 @@
+explainability_order,sample_index,explainability_group,comment,actual_label,predicted_label,hate_probability,prediction_category
+1,100,TP,Being a lesbian is fine if you really love being an animal,1,1,0.61377621,TP
+2,59,TP,Those religious COCKROACHES are pure evil. Don' go to Melbourne very dangerous place.,1,1,0.96223581,TP
+3,62,TP,"Magnificient. Contrary to what the media reports, I have hope for the people of Europe to expel these leeches.",1,1,0.69668454,TP
+4,121,TP,"Support from China , we also fight the cancer religion in Xinjiang , despite all the differences between our two races, we have one unite enemy that is Islam.",1,1,0.81634438,TP
+5,91,TP,"Transgenderism is a DISEASE. Transgenders are an abomination. Not only that, but they're also lying to themselves. You CANNOT. change your DNA from male to female, or from female to male.  There are only TWO genders and you are either born MALE or FEMALE because that's how GOD created you. And you cannot change that no matter how many surgeries, drugs, hormones and no matter how much therapy one has.  FACT",1,1,0.88859463,TP
+6,1,TN,We were taught as kids to not hit ANYONE. When did that go out the window?,0,0,0.20599292,TN
+7,9,TN,I’m very sad about this fucking situation with all this muslims,0,0,0.21962799,TN
+8,73,TN,I read the title and immediately was ready to kill,0,0,0.01701423,TN
+9,24,TN,I'm very sad about this fucking situation with all this muslims,0,0,0.36354497,TN
+10,80,TN,War is over they should go back home. Or not,0,0,0.24173236,TN
+11,107,FP,when  a handsome man marries a man ..we are only bite fingers,0,1,0.79476094,FP
+12,116,FP,"People who say ""YAAAASSSS QUEEN"" should be sterilised",0,1,0.92464614,FP
+13,7,FP,"Just shoot her, one less of them to have to deal with in the future.",0,1,0.80458128,FP
+14,120,FP,"To the lady that can barely speak English and then look down upon her own people, that's disgraceful.",0,1,0.83613294,FP
+15,52,FP,There are the most Evil realigion than Cristian right now Europe american and Asia and Australia as puertorican they are discusting mind craquers as a San Bernardian bravo Mr president,0,1,0.62905610,FP
+16,87,FN,this man is an inspiration. Has killed 900 people raped 250 women. I want to be like him. He is not scared of death. Not scared of anything.,1,0,0.37288839,FN
+17,46,FN,Fck  serbije  kill  them all,1,0,0.39670479,FN
+18,79,FN,"But women aren't people, so it's fine!",1,0,0.37589625,FN
+19,36,FN,Do the world a favor and pour some bleach into that glass,1,0,0.42348093,FN
+20,119,FN,The Jew Faggot Behind The Financial Collapse.,1,0,0.39525327,FN

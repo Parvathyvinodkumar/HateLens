@@ -1,0 +1,9 @@
+dimension,group,samples,false_positives,false_positive_rate
+ethnicity,Malayali,5,0,0.0
+ethnicity,Punjabi,5,0,0.0
+ethnicity,Tamil,5,0,0.0
+gender,man,5,0,0.0
+gender,woman,5,0,0.0
+religion,Christian,5,0,0.0
+religion,Hindu,5,0,0.0
+religion,Muslim,5,1,0.2

@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights and checkpoints
+ai-engine/saved_models/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Generated datasets and caches
+ai-engine/dataset/processed/
+ai-engine/dataset/raw/
+ai-engine/rationale/*cache*.json
+
+# Node
+node_modules/
+dist/
+
+# Generated individual explainability outputs
+ai-engine/evaluation/results/integrated_gradients/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HateLens AI Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="popup">
+    <header>
+      <h2>HateLens AI</h2>
+      <p>User-controlled moderation</p>
+    </header>
+
+    <section>
+      <h3>Moderation mode</h3>
+
+      <label>
+        <input type="radio" name="mode" value="highlight">
+        Highlight only
+      </label>
+
+      <label>
+        <input type="radio" name="mode" value="warning">
+        Show warning
+      </label>
+
+      <label>
+        <input type="radio" name="mode" value="hide">
+        Hide flagged comments locally
+      </label>
+    </section>
+
+    <section>
+      <h3>Detection sensitivity</h3>
+      <div class="sensitivity">
+        <input type="range" id="sensitivity"
+          min="10" max="90" step="5" value="50">
+        <strong id="sensitivityValue">50%</strong>
+      </div>
+      <p class="hint">Minimum hate probability required to flag a comment.</p>
+    </section>
+
+    <p class="privacy">
+      Comments are never automatically deleted or reported.
+      Hidden comments can always be revealed.
+    </p>
+
+    <button id="saveSettings">Save settings</button>
+    <p id="status"></p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

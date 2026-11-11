@@ -1,0 +1,36 @@
+
+{
+  "manifest_version": 3,
+  "name": "HateLens AI",
+  "version": "1.0.0",
+  "description": "Real-time explainable hate speech detection for social media comments.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "externally_connectable": {
+    "matches": [
+      "http://localhost:5173/*",
+      "http://127.0.0.1:5173/*"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "HateLens AI",
+    "default_popup": "popup.html"
+  }
+}

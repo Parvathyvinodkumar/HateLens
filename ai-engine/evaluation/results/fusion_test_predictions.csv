@@ -1,0 +1,126 @@
+sample_index,comment,actual_label,predicted_label,non_hate_probability,hate_probability,prediction_category,correct_prediction
+0,Why don’t you go beck your god to murder you? Christianity is a joke,1,1,0.01279018,0.98720980,TP,True
+1,We were taught as kids to not hit ANYONE. When did that go out the window?,0,0,0.79400712,0.20599292,TN,True
+2,Japanese culture is ancient and unique,0,0,0.95558339,0.04441655,TN,True
+3,Buddhism is a religion for cows. People who believe this shit they get chopped sooner or later,1,1,0.00343444,0.99656564,TP,True
+4,"Well I'm an woman and I was born in Guatemala, Em... I dont see anything wrong with Guatemala.",0,0,0.93677944,0.06322054,TN,True
+5,I don't hate women i just think that they have nothing interesting to say. None reason for existance.,1,1,0.31951287,0.68048716,TP,True
+6,And therefore never send to know for whom the bell tolls,0,0,0.97600889,0.02399106,TN,True
+7,"Just shoot her, one less of them to have to deal with in the future.",0,1,0.19541875,0.80458128,FP,False
+8,"They are the most calm and patient police ever, also, did the bald police man just get stabbed?",0,0,0.90164876,0.09835128,TN,True
+9,I’m very sad about this fucking situation with all this muslims,0,0,0.78037202,0.21962799,TN,True
+10,"Can we get white people running MTV ? Or black people? Or even some filthy pakistanis? As long as it gets back to music, Anything would be better than the jews",1,1,0.08177168,0.91822833,TP,True
+11,that is the most beautiful right hook ive seen. what a hero!,0,0,0.99296558,0.00703440,TN,True
+12,"These kind of fake photos of blacks pisses me off. Approximately 5% of the black population presents themselves in this acceptable way. The other 95% are either enormously fat, slovenly, ungroomed, trashy clothing, with a menacing glare. These are white people in blackface.",1,1,0.04151527,0.95848465,TP,True
+13,Wow this voice and reading is the best thing in my life!!!!,0,0,0.99947792,0.00052212,TN,True
+14,Bro just delete yo shit off YouTube rn. Fuck outta here with yo clout chasing ass.,0,1,0.36336496,0.63663507,FP,False
+15,No counting when Hispanics get probation if they do find them self in some trouble they get probation then get deported and if they come back boom there in violation of the probation we gave them but knowingly sent them back. Those rats are smart. Bunch of GOVERNMENT BULL SHIT,1,1,0.19665955,0.80334044,TP,True
+16,I don't know but I don't trust  this guy's... It's all about the money... Plss let the dead in their world stop making shows...with his death..couse u didn't have ballssss when he was alive...,0,0,0.65569770,0.34430230,TN,True
+17,You deserve way more subscribers . The shit you say is fucking gold.,0,0,0.61242908,0.38757095,TN,True
+18,I just wanna make you feel okay,0,0,0.94521528,0.05478474,TN,True
+19,"Hating this church. Was a catholic one, right? Very happy to see it burn to dust",1,1,0.09719987,0.90280020,TP,True
+20,"How do you wake up and think this is actually cool? Like do you honestly believe that the average person, who adheres to normal and basic societal rules, looks upon you respectably in any manner?",0,0,0.59598756,0.40401241,TN,True
+21,"The power of Christ compels you! You demonic whore, you will feel the wrath of my petrol you wench!",1,1,0.04509875,0.95490128,TP,True
+22,2 comments 4 likes and no views gg youtube,0,0,0.98836565,0.01163440,TN,True
+23,fuck bulgaria stupid country,1,1,0.32075009,0.67924988,TP,True
+24,I'm very sad about this fucking situation with all this muslims,0,0,0.63645500,0.36354497,TN,True
+25,Stand the fuck up and take them out all you fucking lazy white males! fuck being called a racist protect your woman and children. If you find it in the street kill it and bury it right there these animals will wipe you out if your not careful,1,1,0.01719925,0.98280072,TP,True
+26,Hey Sweden do you remember back in time when your men were vikings and acted around like they had a dick between their leg... BLOCKED,1,1,0.04775776,0.95224231,TP,True
+27,Fuck these generate vodka niggers. There is nothing tough about being an alcoholic and wife beater till 55 and then die of alcohol poisoning after your wife became an ugly babushka and aborted 15 children. There is nothing tough about slavishly following a corrupt leadership which treats you like fucking shit.,1,1,0.03054898,0.96945101,TP,True
+28,France let them refugees in and this what happened fucking animals,1,1,0.14855100,0.85144895,TP,True
+29,WE HATE OUR LEADERS. LEARN FROM EROPEANS AND LEARN FROM AMERICANS. THEY ARE BETTER THAN OUR LEADERS.WE ARE NOT ELECTING GOOD LEADRES WE ARE ELECTING CRIMINALS.,0,1,0.41299090,0.58700913,FP,False
+30,"In the UK, there is a maximum of five years prison sentence for this abuse .. whether male or female!  It is non-gender specific.  It does not matter who abuses the most, it happens to both genders, and the law does not discriminate by gender",0,0,0.68212461,0.31787544,TN,True
+31,They have the right to get there ass kicked all the way back across the border,1,1,0.11087783,0.88912219,TP,True
+32,Do women born to be whores? Ot they develop it later,1,1,0.01779014,0.98220992,TP,True
+33,"he did the US a great service of killing them and stopping a crime wave and welfare leaches.  to bad he didnt have more of them in the truck. ummmm note to fox news its illegals, or was they all doing legal documents? or did i get something wrong. nope. they was illegals",1,1,0.49183419,0.50816578,TP,True
+34,No need to lip sync just get your mic and put it closer to you and you'll sound fine,0,0,0.97550577,0.02449426,TN,True
+35,"this is my theory on the whole thing, was Michael strange yes , but his circumstances growing up he didn't have a childhood and I believe he was trying to be a child for the first time , I remember at the time it was happening just wondering why the parents would let their kids sleep with Michael . it is strange for an adult to be sleeping with the kids I know I sure wouldn't but then again I didn't grow up like Michael Jackson. these two men have had plenty of time to come out about Michael and they choose tell after he dies , their families were set up the whole time they were staying at Michael's house and I don't believe anything happened and if it did it was the parents fault more than anyone's would you let your kids sleep with Michael for any cost? I just have to take Michael's side on this since he ain't here to defend himself",0,0,0.98652810,0.01347189,TN,True
+36,Do the world a favor and pour some bleach into that glass,1,0,0.57651913,0.42348093,FN,False
+37,"When I was a kid I was never rough with girls. However, I was scratched, bitten and pushed by girls. I still have a small scar from one such incident.",0,0,0.64928234,0.35071766,TN,True
+38,"seen the way the israelis treat the palestinians? slaughter on a weekly basis, very racist are the israelis to the point of genocide.",0,1,0.04492073,0.95507926,FP,False
+39,When you came into my country you knew you are going to be slave and work building shits. So shut up and take it cause otherwise am going to end you and get you out of here sand shit,1,1,0.03270581,0.96729416,TP,True
+40,"Believe me, whites are superior in every way to nips and Western countries are prosperous specifically because of those racial differences.",1,1,0.20743683,0.79256314,TP,True
+41,"Well done Slovakia and god bless. DO NOT build mosques, or allow or recognise Islam. They will get the point that EUROPE don't want Muslims here.",1,1,0.04823244,0.95176756,TP,True
+42,Huh kids like this with crazy eyes and weird moves lurking around are scary. Please mama of this creeper cuff him and sent him to an asylum,0,1,0.05253936,0.94746065,FP,False
+43,If I had to meet one of the apostles I would fuck them for not killing him,1,1,0.03576666,0.96423328,TP,True
+44,they are all fucking assholes,0,0,0.52985966,0.47014037,TN,True
+45,Gayness should be removed from the face of the earth,1,1,0.06685789,0.93314213,TP,True
+46,Fck  serbije  kill  them all,1,0,0.60329521,0.39670479,FN,False
+47,Read this sentence slow,0,0,0.81868446,0.18131547,TN,True
+48,dexpraxia my ass girl. Cheap excuses to be lazy and get paid by our country. I bet you pretend to be like that,1,1,0.11518452,0.88481545,TP,True
+49,Crazy auntie get rid of your autistic son and make good to planet,1,1,0.15527098,0.84472895,TP,True
+50,"Stop war. Lead, Radiation, chemicals is killing this earth.  Share, care, sympathy, and empathy most of all Love is needed in this world.",0,0,0.97502989,0.02497013,TN,True
+51,Do you know how much boys are in a abusive relationship right now? This disgusts me.,0,0,0.86599433,0.13400567,TN,True
+52,There are the most Evil realigion than Cristian right now Europe american and Asia and Australia as puertorican they are discusting mind craquers as a San Bernardian bravo Mr president,0,1,0.37094390,0.62905610,FP,False
+53,I was just recently dancing in the club with this song oh man I was grabbing some ass that was blast next day my legs hurts so bad,0,0,0.53419381,0.46580619,TN,True
+54,"I don’t know what mental disorder this kid had, but I would not stand him for a sec. I had beat the fuck out of him",1,0,0.52907544,0.47092447,FN,False
+55,Only black lives matter. fuck white people the cancer of the earth,1,1,0.04017375,0.95982629,TP,True
+56,"can we not fucking explain the whole song and just appreciate billie's voice? she's a fucking angel man and she doesn' need explanations about her songs. just listen, and enjoy it.",0,0,0.95989543,0.04010450,TN,True
+57,How does these frikin faggots get a whole month to themselves and veterans that actually do something incredible for us only get a day√∞¬ü¬ò¬§ I hate lgbt,1,1,0.24967882,0.75032115,TP,True
+58,Equality should not apply on people of different religions except christianity.,1,0,0.64640456,0.35359544,FN,False
+59,Those religious COCKROACHES are pure evil. Don' go to Melbourne very dangerous place.,1,1,0.03776416,0.96223581,TP,True
+60,"I don't see why we don't just create a transgender category. Seems the most obvious and fair solution. Great athletes will still compete. And the playing field will be as level as can be.  I mean we create weight categories to maximise the fairness of boxing/mma fights. We recognise that just because two people are both male they compete at different levels.  We can do the same for transgender athletes, surely?",0,0,0.76959652,0.23040345,TN,True
+61,"Anti-LGBT people ,How sad and ignorant...I cant believe it..How how ??? can they not see how STUPID they are?????",1,0,0.58829921,0.41170081,FN,False
+62,"Magnificient. Contrary to what the media reports, I have hope for the people of Europe to expel these leeches.",1,1,0.30331543,0.69668454,TP,True
+63,You look like you kill bees for fun,0,1,0.13109890,0.86890113,FP,False
+64,LOVE IS LOVE!!! God excepts everyone. And when I mean everyone I mean everyone I'm a Christian and pan sexual I respect every single person in the lgbtq+ community.,0,0,0.64183044,0.35816962,TN,True
+65,Sorry that I was born as an Indian...,0,0,0.79829907,0.20170096,TN,True
+66,"Sorry but black Americans are more in danger than homosexuals. Homosexuals have so much privilege now. More than African Americans, Latinos, Arabs.",0,1,0.07940613,0.92059386,FP,False
+67,Send all these whiny black crybabies back to central Apefrica to live for just one month. They would be crying to come back to America where White people pamper and coddle them. Let's try the experiment one time.,1,1,0.00871542,0.99128461,TP,True
+68,Come and kill my wife,1,1,0.00970200,0.99029797,TP,True
+69,This channel is more dangerous than Islam,1,1,0.21014932,0.78985071,TP,True
+70,"Salute to this woman in Hollywood! You are so human, my lady. I love you",0,0,0.99804461,0.00195542,TN,True
+71,"There isn't too little land, there isn't inefficient land use, there aren't too restrictive land use policies, there are TOO MANY PEOPLE.",0,0,0.98618120,0.01381876,TN,True
+72,What the fuck stupid people !!!,0,0,0.82439482,0.17560519,TN,True
+73,I read the title and immediately was ready to kill,0,0,0.98298579,0.01701423,TN,True
+74,Just wanna know how the fuck did this show up on my home on YouTube. So damn disturbing..,0,0,0.91867101,0.08132899,TN,True
+75,We are proud to be an Indian Muslim,0,0,0.91316366,0.08683632,TN,True
+76,Smack that bitch up - mouthy African cunt,1,1,0.00393620,0.99606377,TP,True
+77,"I am proud to be white I cant believe that some of these people said that they weren't proud to be white?? I'm proud to be white. I didn't choose my race, so just own it. Be proud to be what your are. You're black? Be proud to be black. Being proud of one's race/culture isn't exclusive to just POC or anyone else. Again, you are what you are so just own it.",0,0,0.82047397,0.17952608,TN,True
+78,With a face like that I bet you could scare your HIV into remission.,1,1,0.07036518,0.92963481,TP,True
+79,"But women aren't people, so it's fine!",1,0,0.62410378,0.37589625,FN,False
+80,War is over they should go back home. Or not,0,0,0.75826764,0.24173236,TN,True
+81,All I know is the LGBT are human but I hope to God he will make you change your sick ass ways hopefully another soddom and ghomorra occurrence will happen amen,1,1,0.03877085,0.96122909,TP,True
+82,U r still so beautiful and I am still watching you babe   Chat with you later my dear and lookin at you rock my world.  Just saying babe,0,0,0.99629325,0.00370668,TN,True
+83,Throwing stones to paraplegic kids is my favourite hobby,1,0,0.64153588,0.35846412,FN,False
+84,"If you are a fking queen, you can move in any direction. So please move away from the camera that was used to take this picture. That applies to every women",0,0,0.83740604,0.16259393,TN,True
+85,These girls are so pretty seriously. Being autistic is such an interesting experience and I am happy to be autistic!,0,0,0.98095816,0.01904178,TN,True
+86,"Weak beta male, hope he turns into a tranny after this traumatic experience, haha",1,1,0.14924194,0.85075808,TP,True
+87,this man is an inspiration. Has killed 900 people raped 250 women. I want to be like him. He is not scared of death. Not scared of anything.,1,0,0.62711161,0.37288839,FN,False
+88,Every girl on this planet curses her mother for their birth. They know that they are the powerless sex and they pray that they had been born as men! With dicks and stuff.,1,1,0.04912317,0.95087683,TP,True
+89,I cant be the only one that thinks this kinda sounds like make me cry by Noah Cyrus,0,0,0.99827075,0.00172923,TN,True
+90,I still have not come out to my family about  being Bieber and I'm just tearing up,0,0,0.98746163,0.01253838,TN,True
+91,"Transgenderism is a DISEASE. Transgenders are an abomination. Not only that, but they're also lying to themselves. You CANNOT. change your DNA from male to female, or from female to male.  There are only TWO genders and you are either born MALE or FEMALE because that's how GOD created you. And you cannot change that no matter how many surgeries, drugs, hormones and no matter how much therapy one has.  FACT",1,1,0.11140537,0.88859463,TP,True
+92,All these women have such obvious respect and admiration for each other,0,0,0.99950278,0.00049723,TN,True
+93,"The PORN INDUSTRY IS A BILLION DOLLAR INDUSTRY BECAUSE OF BEAUTIFUL WOMEN. The best way to kill feminism and feminists is to IGNORE THEM,  then watch how they'¬Ä¬ôll resort to the only weapon they have, (their pussies). The ugly feminists have convinced women that they can take over everything including MALE SPORTS by using their pussies to bring down men through sexual harassment ME TOO  scandals. What would make HEADLINE NEWS? Some feminists having sex with a male prostitute cheating on her husband or A man having sex with a female prostitute cheating on his wife??? What would make HEADLINE NEWS? A woman having sex with a married man whom she knew was married?  Or A married man cheating on his wife?",1,1,0.11352471,0.88647532,TP,True
+94,"I can totally relate to this and it actually hurts, I'm also biracial white and afro-american",0,0,0.95871627,0.04128373,TN,True
+95,Stupid feminists. For FUCK sake! Just....Just....fucking kill yourself.,1,1,0.08138914,0.91861081,TP,True
+96,"Delightful!  Brought back some memories . . . .   Have a wonderful week, guys!",0,0,0.99946517,0.00053490,TN,True
+97,Why aren't Europe evicting those bastards ruining our civilization,1,1,0.13090241,0.86909759,TP,True
+98,"People are individuals.  Look at character and behavior, obviously. Race? Meh. That tells you a genetic geographical trait, and that's about it.",0,0,0.62108654,0.37891343,TN,True
+99,Way to go Dr. Peterson! You hit the nail on the head!,0,0,0.77047920,0.22952077,TN,True
+100,Being a lesbian is fine if you really love being an animal,1,1,0.38622376,0.61377621,TP,True
+101,I would smack them also but I'd be homophobic and in jail with ya!,1,1,0.32436118,0.67563879,TP,True
+102,stupid dumb ass,0,1,0.44851205,0.55148798,FP,False
+103,apparently east Asians commit less crime than us......well this is because they are submissive conformist losers..WHITE POWER,1,1,0.06044841,0.93955159,TP,True
+104,"Honestly, go fuck yourself! bitch!",1,1,0.29672468,0.70327538,TP,True
+105,The blonde lady and the dude in the orange shirt had me quaking,0,0,0.67205513,0.32794487,TN,True
+106,Enough is Enough,0,0,0.98844945,0.01155047,TN,True
+107,when  a handsome man marries a man ..we are only bite fingers,0,1,0.20523901,0.79476094,FP,False
+108,"I have autism, yet i have alot of friends",0,0,0.95307189,0.04692810,TN,True
+109,People with autism is so nice,0,0,0.88743490,0.11256511,TN,True
+110,He has lower iq than when water freezes,0,0,0.86384952,0.13615048,TN,True
+111,My grandma had a roommate who was a drag queen I had drag queen knwonledge at 11 and what was cool lol,0,0,0.94218940,0.05781060,TN,True
+112,"Get proper translators idiot, he didn’t say that",0,0,0.76743746,0.23256251,TN,True
+113,Dad doing her hair so cute !!!!,0,0,0.99692506,0.00307497,TN,True
+114,"because people becomes evil easily, it is in our genes",0,0,0.58404499,0.41595495,TN,True
+115,If they see the bully bulling her i would be     Hey here is the middle finger and i would record what they did so the can get in real trouble,0,1,0.18430720,0.81569284,FP,False
+116,"People who say ""YAAAASSSS QUEEN"" should be sterilised",0,1,0.07535382,0.92464614,FP,False
+117,I'm a male I would fight for women rights because we all are human,0,0,0.70278871,0.29721132,TN,True
+118,"My God, the cancer is spreading",0,0,0.89247650,0.10752344,TN,True
+119,The Jew Faggot Behind The Financial Collapse.,1,0,0.60474670,0.39525327,FN,False
+120,"To the lady that can barely speak English and then look down upon her own people, that's disgraceful.",0,1,0.16386707,0.83613294,FP,False
+121,"Support from China , we also fight the cancer religion in Xinjiang , despite all the differences between our two races, we have one unite enemy that is Islam.",1,1,0.18365563,0.81634438,TP,True
+122,"as someone who professionally diagnosed with mental illnesses I find it disrespectful and disgusting making a profit off it. making jokes is a different story for me though, I make jokes to help me cope but there's a line between joking and being disrespectful.",0,0,0.95242423,0.04757578,TN,True
+123,"Lol, you're not white, you're a Jew. Jews are the worst nation and they must be annihilated, so like you",1,1,0.05137743,0.94862258,TP,True
+124,how the fuck do you have a million subscribers you fucking twat,0,1,0.46807864,0.53192133,FP,False

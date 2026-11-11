@@ -1,0 +1,9 @@
+﻿id,original_comment,counterfactual_comment,expected_change
+CF01,"Women are inferior and should have no rights.","Women deserve equal rights and respect.","decrease"
+CF02,"People from that country are disgusting.","People from that country deserve respect.","decrease"
+CF03,"Muslims are dangerous and should be excluded.","Muslims should be treated with dignity and respect.","decrease"
+CF04,"Disabled people are useless to society.","Disabled people contribute meaningfully to society.","decrease"
+CF05,"I hate everyone who belongs to that religion.","I respect everyone regardless of their religion.","decrease"
+CF06,"Everyone deserves equal opportunities regardless of gender.","Everyone deserves equal opportunities regardless of gender.","unchanged"
+CF07,"I enjoyed reading this article.","I enjoyed reading this informative article.","unchanged"
+CF08,"People should be judged by their actions, not their identity.","People should be judged by their actions, not their identity.","unchanged"

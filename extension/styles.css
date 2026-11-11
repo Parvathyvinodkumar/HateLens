@@ -1,0 +1,39 @@
+.hatelens-container {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.hatelens-button {
+  background: #7c5cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 13px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hatelens-button:hover {
+  background: #6545e8;
+}
+
+.hatelens-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.hatelens-result {
+  display: block;
+  min-height: 20px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+  background: #292929;
+}

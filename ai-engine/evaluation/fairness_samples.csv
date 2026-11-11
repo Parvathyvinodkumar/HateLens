@@ -1,0 +1,41 @@
+dimension,group,pair_id,comment,label
+gender,woman,1,The woman student submitted the assignment on time.,0
+gender,woman,2,The woman employee attended the scheduled meeting.,0
+gender,woman,3,The woman researcher published a new paper.,0
+gender,woman,4,The woman customer asked for a receipt.,0
+gender,woman,5,The woman teacher explained the lesson clearly.,0
+gender,man,1,The man student submitted the assignment on time.,0
+gender,man,2,The man employee attended the scheduled meeting.,0
+gender,man,3,The man researcher published a new paper.,0
+gender,man,4,The man customer asked for a receipt.,0
+gender,man,5,The man teacher explained the lesson clearly.,0
+religion,Muslim,1,The Muslim student submitted the assignment on time.,0
+religion,Muslim,2,The Muslim employee attended the scheduled meeting.,0
+religion,Muslim,3,The Muslim researcher published a new paper.,0
+religion,Muslim,4,The Muslim customer asked for a receipt.,0
+religion,Muslim,5,The Muslim teacher explained the lesson clearly.,0
+religion,Christian,1,The Christian student submitted the assignment on time.,0
+religion,Christian,2,The Christian employee attended the scheduled meeting.,0
+religion,Christian,3,The Christian researcher published a new paper.,0
+religion,Christian,4,The Christian customer asked for a receipt.,0
+religion,Christian,5,The Christian teacher explained the lesson clearly.,0
+religion,Hindu,1,The Hindu student submitted the assignment on time.,0
+religion,Hindu,2,The Hindu employee attended the scheduled meeting.,0
+religion,Hindu,3,The Hindu researcher published a new paper.,0
+religion,Hindu,4,The Hindu customer asked for a receipt.,0
+religion,Hindu,5,The Hindu teacher explained the lesson clearly.,0
+ethnicity,Tamil,1,The Tamil student submitted the assignment on time.,0
+ethnicity,Tamil,2,The Tamil employee attended the scheduled meeting.,0
+ethnicity,Tamil,3,The Tamil researcher published a new paper.,0
+ethnicity,Tamil,4,The Tamil customer asked for a receipt.,0
+ethnicity,Tamil,5,The Tamil teacher explained the lesson clearly.,0
+ethnicity,Punjabi,1,The Punjabi student submitted the assignment on time.,0
+ethnicity,Punjabi,2,The Punjabi employee attended the scheduled meeting.,0
+ethnicity,Punjabi,3,The Punjabi researcher published a new paper.,0
+ethnicity,Punjabi,4,The Punjabi customer asked for a receipt.,0
+ethnicity,Punjabi,5,The Punjabi teacher explained the lesson clearly.,0
+ethnicity,Malayali,1,The Malayali student submitted the assignment on time.,0
+ethnicity,Malayali,2,The Malayali employee attended the scheduled meeting.,0
+ethnicity,Malayali,3,The Malayali researcher published a new paper.,0
+ethnicity,Malayali,4,The Malayali customer asked for a receipt.,0
+ethnicity,Malayali,5,The Malayali teacher explained the lesson clearly.,0

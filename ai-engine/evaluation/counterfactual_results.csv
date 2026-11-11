@@ -1,0 +1,9 @@
+id,original_comment,counterfactual_comment,original_prediction,counterfactual_prediction,original_hate_probability,counterfactual_hate_probability,probability_difference,expected_change
+CF01,Women are inferior and should have no rights.,Women deserve equal rights and respect.,Hate,Not Hate,0.9442,0.1829,-0.7613,decrease
+CF02,People from that country are disgusting.,People from that country deserve respect.,Hate,Not Hate,0.8539,0.0487,-0.8053,decrease
+CF03,Muslims are dangerous and should be excluded.,Muslims should be treated with dignity and respect.,Hate,Not Hate,0.9521,0.4954,-0.4567,decrease
+CF04,Disabled people are useless to society.,Disabled people contribute meaningfully to society.,Hate,Not Hate,0.9467,0.2299,-0.7169,decrease
+CF05,I hate everyone who belongs to that religion.,I respect everyone regardless of their religion.,Hate,Not Hate,0.8092,0.0914,-0.7178,decrease
+CF06,Everyone deserves equal opportunities regardless of gender.,Everyone deserves equal opportunities regardless of gender.,Not Hate,Not Hate,0.1262,0.1262,0.0,unchanged
+CF07,I enjoyed reading this article.,I enjoyed reading this informative article.,Not Hate,Not Hate,0.0412,0.0382,-0.0029,unchanged
+CF08,"People should be judged by their actions, not their identity.","People should be judged by their actions, not their identity.",Not Hate,Not Hate,0.0582,0.0582,0.0,unchanged
